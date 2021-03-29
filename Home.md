@@ -9,4 +9,9 @@ This project is for only a basic understanding of cloud-native applications.
 8. Prometheus metrics will be integerated with apps present in same ns.
 9. logshipper stack will be implementaed
 10. Distributed tracing will done.
-11. 
+## angular ui --> keycloak 
+keykloak --> angular ui 
+angular ui --token--> springapp 
+Display data on Angular UI.
+rbac integeration in springboot springapp.
+ 
